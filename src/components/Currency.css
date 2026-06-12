@@ -1,0 +1,96 @@
+.container {
+    height: 100vh;         
+    display: flex;
+    justify-content: center; 
+    align-items: center;  
+    column-gap: 20px;   
+}
+
+.Container {
+    place-self: center;
+    padding : 40px ;
+    border-radius: 10px;
+    background-image: linear-gradient(45deg,rgb(78, 78, 208) , rgb(36, 101, 198));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.Container p{
+    text-align: center;
+}
+.currency{
+    color: white;
+
+}
+.in{
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:20px;
+}
+.dropdown img {
+    width: 60px;
+}
+
+.in input{
+    border-radius: 10px ;
+    border-color: transparent;
+     width: 250px; 
+     height: 50px;
+     font-size:  18px;
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     align-items: center;
+     text-align: center;
+}
+ .in img:hover{
+    cursor: pointer;
+ }
+
+ .Rates{
+    padding-top: 30px;
+    width: 100%;
+    display: flex;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap : 20px
+ }
+
+ .Rates h3{
+    text-align: start;
+}
+
+.exchange{
+    padding: 10px;
+    background-color: aliceblue;
+    color: black;
+    font-size: 1 rem;
+    border-radius: 10px;
+}
+
+.dropdown{
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+}
+
+.fdown{
+    padding: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.Btn{
+    padding: 8px;
+    font-size: 1rem;
+    border-width: 0;
+    border-radius: 10px;
+    font-weight: bolder;
+    background-color: rgb(27, 64, 167);
+    color: white;
+}
+
+.Btn:hover{
+    cursor: pointer;
+}
